@@ -983,5 +983,27 @@
     "arduinouno.setIoMode.IN_OUT.output": "输出",
     "arduinouno.setIoMode.IN_OUT.input": "输入",
     "arduinouno.setIoMode.COLOR.white": "白色",
-    "arduinouno.setIoMode.COLOR.black": "黑色"
+    "arduinouno.setIoMode.COLOR.black": "黑色",
+    "ic2007.name": "ic2007",
+    "ic2007.actuator": "执行器",
+    "ic2007.motor": "端口 [PORT] 舵机转动至 [DEGREE] 度",
+    "ic2007.movePort": "左轮端口 [ONE]，右轮端口 [TWO]",
+    "ic2007.ledSwitch": "端口 [ONE] LED [TWO]",
+    "ic2007.ledCirInit": "端口 [ONE] 灯环初始化，数量 [TWO]",
+    "ic2007.ledCirColor": "端口 [THREE] 灯环 [ONE] 颜色 [TWO]",
+    "ic2007.ledCirStart": "端口 [TWO] 灯环 [ONE]",
+    "ic2007.ledCirAllColor": "端口 [TWO] 所有灯环颜色 [ONE]",
+    "ic2007.sensor": "传感器",
+    "ic2007.Ultrasonic": "[ONE] 超声波传感器",
+    "ic2007.Light": "[ONE] 光线传感器",
+    "ic2007.Button": "[ONE] 按钮是否被按下？",
+    "ic2007.joystickRepo": "端口 [TWO] 摇杆 [ONE] 方向",
+    "ic2007.Potentiometer": "[ONE] 电位器",
+    "ic2007.sound": "声音强度",
+    "ic2007.menuSwitch.open": "开启",
+    "ic2007.menuSwitch.close": "关闭",
+    "ic2007.moveSpeed": "M1 以 [ONE]% 功率旋转，M2 以 [TWO]% 功率旋转",
+    "ic2007.moveLeftSpeed": "电机 [FOUR] 以 [ONE]% 功率转动 [TWO] 秒"
+
+
 }

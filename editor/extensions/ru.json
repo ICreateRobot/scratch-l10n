@@ -1049,7 +1049,28 @@
   "arduinouno.setIoMode.IN_OUT.output": "ВЫХОД",
   "arduinouno.setIoMode.IN_OUT.input": "ВХОД",
   "arduinouno.setIoMode.COLOR.white": "белый",
-  "arduinouno.setIoMode.COLOR.black": "чёрный"
+  "arduinouno.setIoMode.COLOR.black": "чёрный",
+  "ic2007.name": "ic2007",
+  "ic2007.actuator": "Исполнительный механизм",
+  "ic2007.motor": "Порт [PORT] сервопривод поворачивается на [DEGREE] градусов",
+  "ic2007.movePort": "Порт левого колеса [ONE], порт правого колеса [TWO]",
+  "ic2007.ledSwitch": "Порт [ONE] LED [TWO]",
+  "ic2007.ledCirInit": "Порт [ONE] инициализация светодиодного кольца, количество [TWO]",
+  "ic2007.ledCirColor": "Порт [THREE] светодиодное кольцо [ONE] цвет [TWO]",
+  "ic2007.ledCirStart": "Порт [TWO] светодиодное кольцо [ONE]",
+  "ic2007.ledCirAllColor": "Порт [TWO] все светодиодное кольцо цвет [ONE]",
+  "ic2007.sensor": "Датчик",
+  "ic2007.Ultrasonic": "[ONE] ультразвуковой датчик",
+  "ic2007.Light": "[ONE] датчик освещенности",
+  "ic2007.Button": "Кнопка [ONE] нажата?",
+  "ic2007.joystickRepo": "Порт [TWO] джойстик направление [ONE]",
+  "ic2007.Potentiometer": "[ONE] потенциометр",
+  "ic2007.sound": "Уровень звука",
+  "ic2007.menuSwitch.open": "Открыть",
+  "ic2007.menuSwitch.close": "Закрыть",
+  "ic2007.moveSpeed": "M1 вращается с мощностью [ONE]%, M2 вращается с мощностью [TWO]%",
+  "ic2007.moveLeftSpeed": "Мотор [FOUR] вращается с мощностью [ONE]% в течение [TWO] сек"
+
 
 
 }

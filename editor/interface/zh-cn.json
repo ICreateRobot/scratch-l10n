@@ -638,5 +638,6 @@
     "control.Processing": "处理中",
     "control.Download": "下载",
     "control.Uninstall": "卸载",
-    "control.nologs": "暂无下载日志"
+    "control.nologs": "暂无下载日志",
+    "gui.download.ic2007":"请先连接设备"
 }

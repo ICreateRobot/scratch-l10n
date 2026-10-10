@@ -615,5 +615,6 @@
     "control.Processing": "Przetwarzanie",
     "control.Download": "Pobierz",
     "control.Uninstall": "Odinstaluj",
-    "control.nologs": "Brak dzienników pobierania"
+    "control.nologs": "Brak dzienników pobierania",
+    "gui.download.ic2007":"Najpierw podłącz urządzenie."
 }

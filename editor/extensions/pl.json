@@ -1007,6 +1007,26 @@
     "arduinouno.setIoMode.IN_OUT.output": "WYJŚCIE",
     "arduinouno.setIoMode.IN_OUT.input": "WEJŚCIE",
     "arduinouno.setIoMode.COLOR.white": "biały",
-    "arduinouno.setIoMode.COLOR.black": "czarny"
+    "arduinouno.setIoMode.COLOR.black": "czarny",
+    "ic2007.name": "ic2007",
+    "ic2007.actuator": "Siłownik",
+    "ic2007.motor": "Port [PORT] serwo obraca się do [DEGREE] stopni",
+    "ic2007.movePort": "Port lewego koła [ONE], port prawego koła [TWO]",
+    "ic2007.ledSwitch": "Port [ONE] LED [TWO]",
+    "ic2007.ledCirInit": "Port [ONE] inicjalizacja pierścienia LED, liczba [TWO]",
+    "ic2007.ledCirColor": "Port [THREE] pierścień LED [ONE] kolor [TWO]",
+    "ic2007.ledCirStart": "Port [TWO] pierścień LED [ONE]",
+    "ic2007.ledCirAllColor": "Port [TWO] wszystkie pierścienie LED kolor [ONE]",
+    "ic2007.sensor": "Czujnik",
+    "ic2007.Ultrasonic": "Czujnik ultradźwiękowy [ONE]",
+    "ic2007.Light": "Czujnik światła [ONE]",
+    "ic2007.Button": "Przycisk [ONE] jest wciśnięty?",
+    "ic2007.joystickRepo": "Port [TWO] dżojstik kierunek [ONE]",
+    "ic2007.Potentiometer": "Potencjometr [ONE]",
+    "ic2007.sound": "Poziom dźwięku",
+    "ic2007.menuSwitch.open": "Otwórz",
+    "ic2007.menuSwitch.close": "Zamknij",
+    "ic2007.moveSpeed": "M1 obraca się z mocą [ONE]%, M2 obraca się z mocą [TWO]%",
+    "ic2007.moveLeftSpeed": "Silnik [FOUR] obraca się z mocą [ONE]% przez [TWO] sek"
 
 }

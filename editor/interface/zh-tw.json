@@ -643,5 +643,6 @@
     "control.Processing": "處理中",
     "control.Download": "下載",
     "control.Uninstall": "解除安裝",
-    "control.nologs": "暫無下載日誌"
+    "control.nologs": "暫無下載日誌",
+    "gui.download.ic2007":"請先連接裝置"
 }

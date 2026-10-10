@@ -5929,7 +5929,8 @@ export default {
     "control.Processing": "Processing",
     "control.Download": "Download",
     "control.Uninstall": "Uninstall",
-    "control.nologs": "No download logs"
+    "control.nologs": "No download logs",
+    "gui.download.ic2007": "Please connect the device first."
   },
   "es": {
     "gui.alerts.tryAgain": "Vuelve a intentarlo",
@@ -19529,7 +19530,8 @@ export default {
     "control.Processing": "Przetwarzanie",
     "control.Download": "Pobierz",
     "control.Uninstall": "Odinstaluj",
-    "control.nologs": "Brak dzienników pobierania"
+    "control.nologs": "Brak dzienników pobierania",
+    "gui.download.ic2007": "Najpierw podłącz urządzenie."
   },
   "pt": {
     "gui.alerts.tryAgain": "Tentar de Novo",
@@ -21162,7 +21164,8 @@ export default {
     "control.Processing": "Обработка",
     "control.Download": "Скачать",
     "control.Uninstall": "Удалить",
-    "control.nologs": "Нет журналов загрузки"
+    "control.nologs": "Нет журналов загрузки",
+    "gui.download.ic2007": "Пожалуйста, сначала подключите устройство."
   },
   "nso": {
     "gui.alerts.tryAgain": "Leka Gape",
@@ -24637,7 +24640,8 @@ export default {
     "control.Processing": "处理中",
     "control.Download": "下载",
     "control.Uninstall": "卸载",
-    "control.nologs": "暂无下载日志"
+    "control.nologs": "暂无下载日志",
+    "gui.download.ic2007": "请先连接设备"
   },
   "zh-tw": {
     "gui.alerts.tryAgain": "再試一次",
@@ -25042,6 +25046,7 @@ export default {
     "control.Processing": "處理中",
     "control.Download": "下載",
     "control.Uninstall": "解除安裝",
-    "control.nologs": "暫無下載日誌"
+    "control.nologs": "暫無下載日誌",
+    "gui.download.ic2007": "請先連接裝置"
   }
 };

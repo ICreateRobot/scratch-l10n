@@ -638,5 +638,6 @@
     "control.Processing": "Обработка",
     "control.Download": "Скачать",
     "control.Uninstall": "Удалить",
-    "control.nologs": "Нет журналов загрузки"
+    "control.nologs": "Нет журналов загрузки",
+    "gui.download.ic2007":"Пожалуйста, сначала подключите устройство."
 }

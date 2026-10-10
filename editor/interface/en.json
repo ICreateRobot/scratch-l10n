@@ -637,5 +637,6 @@
     "control.Processing": "Processing",
     "control.Download": "Download",
     "control.Uninstall": "Uninstall",
-    "control.nologs": "No download logs"
+    "control.nologs": "No download logs",
+    "gui.download.ic2007":"Please connect the device first."
 }

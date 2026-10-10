@@ -984,5 +984,26 @@
   "arduinouno.setIoMode.IN_OUT.output": "OUTPUT",
   "arduinouno.setIoMode.IN_OUT.input": "INPUT",
   "arduinouno.setIoMode.COLOR.white": "white",
-  "arduinouno.setIoMode.COLOR.black": "black"
+  "arduinouno.setIoMode.COLOR.black": "black",
+  "ic2007.name": "ic2007",
+  "ic2007.actuator": "Actuator",
+  "ic2007.motor": "Port [PORT] servo rotates to [DEGREE] degrees",
+  "ic2007.movePort": "Left wheel port [ONE], right wheel port [TWO]",
+  "ic2007.ledSwitch": "Port [ONE] LED [TWO]",
+  "ic2007.ledCirInit": "Port [ONE] LED ring initialize, count [TWO]",
+  "ic2007.ledCirColor": "Port [THREE] LED ring [ONE] color [TWO]",
+  "ic2007.ledCirStart": "Port [TWO] LED ring [ONE]",
+  "ic2007.ledCirAllColor": "Port [TWO] all LED ring color [ONE]",
+  "ic2007.sensor": "Sensor",
+  "ic2007.Ultrasonic": "[ONE] ultrasonic sensor",
+  "ic2007.Light": "[ONE] light sensor",
+  "ic2007.Button": "[ONE] button is pressed?",
+  "ic2007.joystickRepo": "Port [TWO] joystick [ONE] direction",
+  "ic2007.Potentiometer": "[ONE] potentiometer",
+  "ic2007.sound": "Sound level",
+  "ic2007.menuSwitch.open": "Open",
+  "ic2007.menuSwitch.close": "Close",
+  "ic2007.moveSpeed": "M1 rotates at [ONE]% power, M2 rotates at [TWO]% power",
+  "ic2007.moveLeftSpeed": "Motor [FOUR] rotates at [ONE]% power for [TWO] secs"
+
 }
