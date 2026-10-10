@@ -105,7 +105,7 @@ __webpack_require__.r(__webpack_exports__);
  * @type {Object} Key Value pairs of locale code: Language name written in the language
  */
 
-var locales = {
+const locales = {
   'ab': {
     name: 'Аҧсшәа'
   },
@@ -347,7 +347,7 @@ var locales = {
     name: '繁體中文'
   }
 };
-var customLocales = {
+const customLocales = {
   'ab': {
     locale: 'ab',
     parentLocale: 'ru'
@@ -380,7 +380,7 @@ var customLocales = {
     parentLocale: 'zh'
   }
 };
-var localeMap = {
+const localeMap = {
   'aa-dj': 'aa_DJ',
   'es-419': 'es_419',
   // ja-Hira: no map - it's 'ja-Hira' on transifex
@@ -390,8 +390,8 @@ var localeMap = {
 };
 
 // list of RTL locales supported, and a function to check whether a locale is RTL
-var rtlLocales = ['ar', 'ckb', 'fa', 'he'];
-var isRtl = function isRtl(locale) {
+const rtlLocales = ['ar', 'ckb', 'fa', 'he'];
+const isRtl = locale => {
   return rtlLocales.indexOf(locale) !== -1;
 };
 
