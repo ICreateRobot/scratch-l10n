@@ -5930,7 +5930,10 @@ export default {
     "control.Download": "Download",
     "control.Uninstall": "Uninstall",
     "control.nologs": "No download logs",
-    "gui.download.ic2007": "Please connect the device first."
+    "gui.download.ic2007": "Please connect the device first.",
+    "gui.ai.apiKeyPlaceholder": "Enter DeepSeek API Key",
+    "gui.ai.apiKeyConfirm": "Confirm",
+    "gui.ai.apiKeyHint": "The API Key is not saved; please keep it safe yourself."
   },
   "es": {
     "gui.alerts.tryAgain": "Vuelve a intentarlo",
@@ -19531,7 +19534,10 @@ export default {
     "control.Download": "Pobierz",
     "control.Uninstall": "Odinstaluj",
     "control.nologs": "Brak dzienników pobierania",
-    "gui.download.ic2007": "Najpierw podłącz urządzenie."
+    "gui.download.ic2007": "Najpierw podłącz urządzenie.",
+    "gui.ai.apiKeyPlaceholder": "Wprowadź klucz API DeepSeek",
+    "gui.ai.apiKeyConfirm": "Potwierdź",
+    "gui.ai.apiKeyHint": "Klucz API nie jest zapisywany. Przechowuj go w bezpiecznym miejscu."
   },
   "pt": {
     "gui.alerts.tryAgain": "Tentar de Novo",
@@ -21165,7 +21171,10 @@ export default {
     "control.Download": "Скачать",
     "control.Uninstall": "Удалить",
     "control.nologs": "Нет журналов загрузки",
-    "gui.download.ic2007": "Пожалуйста, сначала подключите устройство."
+    "gui.download.ic2007": "Пожалуйста, сначала подключите устройство.",
+    "gui.ai.apiKeyPlaceholder": "Введите API-ключ DeepSeek",
+    "gui.ai.apiKeyConfirm": "Подтвердить",
+    "gui.ai.apiKeyHint": "API-ключ не сохраняется. Пожалуйста, храните его в безопасном месте."
   },
   "nso": {
     "gui.alerts.tryAgain": "Leka Gape",
@@ -24641,7 +24650,10 @@ export default {
     "control.Download": "下载",
     "control.Uninstall": "卸载",
     "control.nologs": "暂无下载日志",
-    "gui.download.ic2007": "请先连接设备"
+    "gui.download.ic2007": "请先连接设备",
+    "gui.ai.apiKeyPlaceholder": "请输入 DeepSeek API 密钥",
+    "gui.ai.apiKeyConfirm": "确认",
+    "gui.ai.apiKeyHint": "API 密钥不会被保存，请自行妥善保管。"
   },
   "zh-tw": {
     "gui.alerts.tryAgain": "再試一次",
@@ -25047,6 +25059,9 @@ export default {
     "control.Download": "下載",
     "control.Uninstall": "解除安裝",
     "control.nologs": "暫無下載日誌",
-    "gui.download.ic2007": "請先連接裝置"
+    "gui.download.ic2007": "請先連接裝置",
+    "gui.ai.apiKeyPlaceholder": "請輸入 DeepSeek API 金鑰",
+    "gui.ai.apiKeyConfirm": "確認",
+    "gui.ai.apiKeyHint": "API 金鑰不會被儲存，請自行妥善保管。"
   }
 };

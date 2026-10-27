@@ -1693,5 +1693,8 @@
   "ic2007.menuSwitch.close",
   "ic2007.moveSpeed",
   "gui.download.ic2007",
-  "ic2007.moveLeftSpeed"
+  "ic2007.moveLeftSpeed",
+  "gui.ai.apiKeyPlaceholder",
+  "gui.ai.apiKeyConfirm",
+  "gui.ai.apiKeyHint"
 ]

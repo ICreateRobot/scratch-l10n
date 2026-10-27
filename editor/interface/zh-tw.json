@@ -644,5 +644,8 @@
     "control.Download": "下載",
     "control.Uninstall": "解除安裝",
     "control.nologs": "暫無下載日誌",
-    "gui.download.ic2007":"請先連接裝置"
+    "gui.download.ic2007":"請先連接裝置",
+    "gui.ai.apiKeyPlaceholder": "請輸入 DeepSeek API 金鑰",
+    "gui.ai.apiKeyConfirm": "確認",
+    "gui.ai.apiKeyHint": "API 金鑰不會被儲存，請自行妥善保管。"
 }

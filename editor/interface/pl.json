@@ -616,5 +616,8 @@
     "control.Download": "Pobierz",
     "control.Uninstall": "Odinstaluj",
     "control.nologs": "Brak dzienników pobierania",
-    "gui.download.ic2007":"Najpierw podłącz urządzenie."
+    "gui.download.ic2007":"Najpierw podłącz urządzenie.",
+    "gui.ai.apiKeyPlaceholder": "Wprowadź klucz API DeepSeek",
+    "gui.ai.apiKeyConfirm": "Potwierdź",
+    "gui.ai.apiKeyHint": "Klucz API nie jest zapisywany. Przechowuj go w bezpiecznym miejscu."
 }

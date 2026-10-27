@@ -639,5 +639,8 @@
     "control.Download": "Скачать",
     "control.Uninstall": "Удалить",
     "control.nologs": "Нет журналов загрузки",
-    "gui.download.ic2007":"Пожалуйста, сначала подключите устройство."
+    "gui.download.ic2007":"Пожалуйста, сначала подключите устройство.",
+    "gui.ai.apiKeyPlaceholder": "Введите API-ключ DeepSeek",
+    "gui.ai.apiKeyConfirm": "Подтвердить",
+    "gui.ai.apiKeyHint": "API-ключ не сохраняется. Пожалуйста, храните его в безопасном месте."
 }

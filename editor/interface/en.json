@@ -638,5 +638,8 @@
     "control.Download": "Download",
     "control.Uninstall": "Uninstall",
     "control.nologs": "No download logs",
-    "gui.download.ic2007":"Please connect the device first."
+    "gui.download.ic2007":"Please connect the device first.",
+    "gui.ai.apiKeyPlaceholder": "Enter DeepSeek API Key",
+    "gui.ai.apiKeyConfirm": "Confirm",
+    "gui.ai.apiKeyHint": "The API Key is not saved; please keep it safe yourself."
 }
